@@ -27,3 +27,38 @@ secrets.yaml
 # OS
 .DS_Store
 Thumbs.db
+
+# Terraform local state and working files
+**/.terraform/*
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/tfplan
+**/*.tfvars
+**/*.tfvars.json
+**/crash.log
+**/crash.*.log
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+.angular/
+
+# Java/Maven generated files
+target/
+effective-pom.xml
+
+# Temporary configuration backups
+*.before-*
+*.pre-*
+*.backup
+
+# Terraform generated files and local state
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+
+# Local Terraform state backup
+terraform/envs/**/iam-state-backup.json
